@@ -26,7 +26,7 @@ It features:
 
 Here is a screenshot of the application running in the emulator displaying a calculated BMI:
 
-![BMI Calculator App Preview](screenshot.png)
+![BMI Calculator App Preview](bmi_preview.png)
 
 ---
 
